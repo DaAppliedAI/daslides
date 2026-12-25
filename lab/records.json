@@ -59,11 +59,11 @@
     "title": "DaSlides developer edition",
     "summary": "DaSlides is a slide editor for developers building presentation tools. The example lets you edit a two-slide deck, save a speaker cue and present from a selected slide.",
     "credit": "Aly Dawlad · Da Applied AI Lab",
-    "revision": 1,
-    "version": "0.1.0-dev.1",
-    "source": "https://github.com/DaAppliedAI/daslides/releases/tag/v0.1.0-dev.1",
+    "revision": 2,
+    "version": "0.1.0",
+    "source": "https://github.com/DaAppliedAI/daslides/releases/tag/v0.1.0",
     "repository": "https://github.com/DaAppliedAI/daslides",
-    "commit": "79bca6528990fb50a7b2c878d0eab6d2000ec8b2",
+    "commit": "20f3ee08c31682fd7b3105b950c98be6021b4e8e",
     "path": "apps/daslides/main.tsx",
     "licence": "MIT. Third-party font, icon and dependency notices travel with the build.",
     "capabilities": [
@@ -73,6 +73,9 @@
     ],
     "use": "Build the tagged source using Node 24 and the instructions in README.md. Open Garden talk. The first thumbnail shows “The garden in bloom”. The second slide is about where to plant. Choose the first one. Click Speaker notes beneath the canvas. Type “Ask which beds get the morning sun.” Click outside the notes field to finish.",
     "limits": "Open the same URL in a fresh profile. The first slide starts without the saved question. Reopen the original profile to recover the note. This source edition targets desktop browsers. Da Environment installation and native macOS distribution are untested.",
-    "evidence": "After a reload, slide 1 kept “Ask which beds get the morning sun.” Presenting from slide 2 opened “Where to plant”. Tested on a synthetic fixture in Chromium on macOS. See docs/capability.md at this version for the procedure and expected failure."
+    "evidence": "After a reload, slide 1 kept “Ask which beds get the morning sun.” Presenting from slide 2 opened “Where to plant”. Tested on a synthetic fixture in Chromium on macOS. See docs/capability.md at this version for the procedure and expected failure.",
+    "prior": "https://github.com/DaAppliedAI/daslides/blob/3d12dda1b67385e1ed3315f6c57777c384c6527a/lab/records.json",
+    "change": "First regular developer source release with new preview artwork and citation metadata. The browser example is unchanged.",
+    "published": "2026-12-25"
   }
 ]
