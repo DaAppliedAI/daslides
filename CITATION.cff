@@ -13,3 +13,4 @@ license: MIT
 url: "https://github.com/DaAppliedAI/daslides/releases/tag/v0.1.0"
 date-released: 2026-12-25
 abstract: "DaSlides is a slide editor for developers building presentation tools. The example lets you edit a two-slide deck, save a speaker cue and present from a selected slide."
+doi: "10.5281/zenodo.25620103"

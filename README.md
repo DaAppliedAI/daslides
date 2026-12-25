@@ -6,7 +6,7 @@
 
 DaSlides is a slide editor for developers building presentation tools. The example lets you edit a two-slide deck, save a speaker cue and present from a selected slide.
 
-[Source version 0.1.0](https://github.com/DaAppliedAI/daslides/releases/tag/v0.1.0) · [Capabilities](docs/capability.md) · [Lab records](lab/records.json) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+[Source version 0.1.0](https://github.com/DaAppliedAI/daslides/releases/tag/v0.1.0) · [Version DOI · 10.5281/zenodo.25620103](https://doi.org/10.5281/zenodo.25620103) · [Capabilities](docs/capability.md) · [Lab records](lab/records.json) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
 
 [Application checks](https://github.com/DaAppliedAI/daslides/actions/workflows/app-check.yml) · [Lab preflight](https://github.com/DaAppliedAI/daslides/actions/workflows/lab-check.yml) · [Checksums](https://github.com/DaAppliedAI/daslides/releases/download/v0.1.0/SHA256SUMS) · [Posters](lab/media/)
 
