@@ -1,4 +1,6 @@
-![DaSlides — A dark green garden slide with a question in the speaker notes below it.](lab/media/banner.png)
+![DaSlides · Research preview. A presenter checks a revenue slide, its speaker note and a related source in the side panel.](lab/media/banner.png)
+
+*The developer build supports slide edits, speaker notes and presenting. The agent and connected file picker are design references.*
 
 # DaSlides
 
