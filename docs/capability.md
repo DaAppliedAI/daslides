@@ -6,9 +6,11 @@
 
 `save-a-slide-cue` · A presenter
 
-Open Garden talk. The first thumbnail shows “The garden in bloom”. The second slide is about where to plant. Choose the first one.
+**Starting point.** Open Garden talk. The first thumbnail shows “The garden in bloom”. The second slide is about where to plant. Choose the first one.
 
-Open Garden talk. The first thumbnail shows “The garden in bloom”. The second slide is about where to plant. Choose the first one. Click Speaker notes beneath the canvas. Type “Ask which beds get the morning sun.” Click outside the notes field to finish. Reload the page and select slide 1. Your question appears below the slide. The title on the slide still reads “The garden in bloom”.
+**Check.** Click Speaker notes beneath the canvas. Type “Ask which beds get the morning sun.” Click outside the notes field to finish. Reload the page and select slide 1. Your question appears below the slide. The title on the slide still reads “The garden in bloom”.
+
+**Expected result.** After a reload, slide 1 kept “Ask which beds get the morning sun.” Presenting from slide 2 opened “Where to plant”.
 
 Use the same browser profile and address. This example keeps one sample deck locally. It has no cloud sync or connected writing agent.
 
@@ -16,9 +18,11 @@ Use the same browser profile and address. This example keeps one sample deck loc
 
 `present-a-slide` · A presenter
 
-Select the second thumbnail in Garden talk.
+**Starting point.** Select the second thumbnail in Garden talk.
 
-Check the presentation view itself. Compare its heading with the selected thumbnail.
+**Check.** Check the presentation view itself. Compare its heading with the selected thumbnail.
+
+**Expected result.** Click Present from this slide. The presentation starts with “Where to plant”.
 
 This two-slide test covers the starting position. It does not measure exports, external displays or presenter hardware.
 
@@ -26,9 +30,11 @@ This two-slide test covers the starting position. It does not measure exports, e
 
 `reopen-local-edit` · A person editing a local sample
 
-One editable sample, a known value, a working browser storage area and a second value to save.
+**Starting point.** One editable sample, a known value, a working browser storage area and a second value to save.
 
-Record the file ID, update one value and finish editing. Reload from the same origin and profile. Compare the ID, edited value and a neighbouring value. Repeat on a fresh profile and verify that the original sample opens.
+**Check.** Record the file ID, update one value and finish editing. Reload from the same origin and profile. Compare the ID, edited value and a neighbouring value. Repeat on a fresh profile and verify that the original sample opens.
+
+**Expected result.** The same file opens with the changed value and the other sample content intact.
 
 A different browser profile or origin has its own storage. Removing the site data discards the local copy. No remote synchronisation is implied.
 
