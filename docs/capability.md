@@ -1,6 +1,6 @@
 # DaSlides capability checks
 
-**Objective.** Keep a question with the opening slide. Check the result with a synthetic fixture and repeat it after reloading. This is an implementation check for 0.1.0-dev.1. It makes no claim about user outcomes.
+**Objective.** Keep a question with the opening slide. Check the result with a synthetic fixture and repeat it after reloading. This is an implementation check for 0.1.0. It makes no claim about user outcomes.
 
 ## Save a cue with its slide
 

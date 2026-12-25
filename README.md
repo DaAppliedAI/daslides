@@ -1,14 +1,14 @@
-![DaSlides · Research preview. A presenter checks a revenue slide, its speaker note and a related source in the side panel.](lab/media/banner.png)
+![DaSlides · Research preview. An agent proposes a change on the slide beside the orange deck with Da eyes.](lab/media/banner.png)
 
-*The developer build supports slide edits, speaker notes and presenting. The agent and connected file picker are design references.*
+*Edit slides, save speaker notes and present a deck. The agent comparison in the poster illustrates the design.*
 
 # DaSlides
 
 DaSlides is a slide editor for developers building presentation tools. The example lets you edit a two-slide deck, save a speaker cue and present from a selected slide.
 
-[Source version 0.1.0-dev.1](https://github.com/DaAppliedAI/daslides/releases/tag/v0.1.0-dev.1) · [Capabilities](docs/capability.md) · [Lab records](lab/records.json) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+[Source version 0.1.0](https://github.com/DaAppliedAI/daslides/releases/tag/v0.1.0) · [Capabilities](docs/capability.md) · [Lab records](lab/records.json) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
 
-[Application checks](https://github.com/DaAppliedAI/daslides/actions/workflows/app-check.yml) · [Lab preflight](https://github.com/DaAppliedAI/daslides/actions/workflows/lab-check.yml) · [Checksums](https://github.com/DaAppliedAI/daslides/releases/download/v0.1.0-dev.1/SHA256SUMS) · [Posters](lab/media/)
+[Application checks](https://github.com/DaAppliedAI/daslides/actions/workflows/app-check.yml) · [Lab preflight](https://github.com/DaAppliedAI/daslides/actions/workflows/lab-check.yml) · [Checksums](https://github.com/DaAppliedAI/daslides/releases/download/v0.1.0/SHA256SUMS) · [Posters](lab/media/)
 
 ## Build locally
 

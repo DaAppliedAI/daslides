@@ -1,4 +1,4 @@
-# DaSlides 0.1.0-dev.1
+# DaSlides 0.1.0
 
 DaSlides is a slide editor for developers building presentation tools. The example lets you edit a two-slide deck, save a speaker cue and present from a selected slide.
 
