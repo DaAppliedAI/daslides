@@ -1,0 +1,32 @@
+{
+  "name": "@da-editor/docs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "React editing surface for page-engine documents (designed DaDocs and DaSlides).",
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/surface.css"
+  },
+  "dependencies": {
+    "@da-editor/contract": "*",
+    "@da-editor/page-engine": "*",
+    "@da-editor/rich-text": "*",
+    "@tiptap/core": "3.31.4",
+    "@tiptap/pm": "3.31.4",
+    "@tiptap/react": "3.31.4",
+    "@da-editor/kit": "*",
+    "@da-editor/citations": "*"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "engines": {
+    "node": ">=24"
+  },
+  "license": "MIT"
+}

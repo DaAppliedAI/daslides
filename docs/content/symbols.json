@@ -1,0 +1,17 @@
+[
+  {
+    "page": "daslides.start.en",
+    "icon": "book-bookmark",
+    "label": "Add a speaker note"
+  },
+  {
+    "page": "daslides.storage.en",
+    "icon": "archive-check",
+    "label": "Saved changes"
+  },
+  {
+    "page": "daslides.build.en",
+    "icon": "checklist",
+    "label": "Build and test"
+  }
+]

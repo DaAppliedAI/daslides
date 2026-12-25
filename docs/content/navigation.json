@@ -1,0 +1,32 @@
+[
+  {
+    "collection": "daslides",
+    "id": "start",
+    "lang": "en",
+    "label": "DaSlides",
+    "owner": "Da Applied AI Lab",
+    "tab": "DaSlides",
+    "group": "First steps",
+    "layout": "guide"
+  },
+  {
+    "collection": "daslides",
+    "id": "storage",
+    "lang": "en",
+    "label": "DaSlides",
+    "owner": "Da Applied AI Lab",
+    "tab": "DaSlides",
+    "group": "First steps",
+    "layout": "guide"
+  },
+  {
+    "collection": "daslides",
+    "id": "build",
+    "lang": "en",
+    "label": "DaSlides",
+    "owner": "Da Applied AI Lab",
+    "tab": "DaSlides",
+    "group": "Contribute",
+    "layout": "guide"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "@da-editor/citations",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Headless references: CSL-style records, APA 7 and MLA 9 in-text and bibliography formatting, citation checks. No AI, no network.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "sideEffects": false,
+  "dependencies": {
+    "zod": "4.6.5"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "peerDependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "license": "MIT"
+}
